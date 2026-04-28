@@ -35,12 +35,6 @@ for responses. This pipeline routes every email correctly in under
    - Auto-respond: Claude's reply sent directly via Gmail + Airtable log
 4. All tickets logged in Airtable regardless of path taken
 
-## Error handling
-If routing fails, an immediate Slack alert AND email are sent
-to the team with explicit instructions to check the support inbox
-manually. Failed tickets are logged in Airtable with status
-"routing-failed" so nothing is ever lost.
-
 ## Human-in-the-loop design
 Complex complaints and account issues always go to a human.
 Auto-respond is limited to clearly answerable FAQ questions only.
